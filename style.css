@@ -1,0 +1,120 @@
+body {
+    background-color: rgb(246, 213, 213);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+h1{
+    font-family: "Honk",'Courier New', Courier, monospace;
+    font-size: 65px;
+}
+
+.calculator {
+    background-color: rgb(254, 236, 236);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    width: 250px;
+    height: 320px;
+    border: 2px #946f84 solid;
+    border-radius: 20px;
+    box-shadow: 0 7px 10px rgb(122, 122, 122);
+
+}
+
+#displayInput{
+    background-color: #fdffec;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    width: 209px;
+    height: 45px;
+    padding: 5px; 
+    border: 1px solid rgb(147, 147, 147);
+    border-radius: 8px;
+    margin: 5px;
+}
+
+#displayInput:placeholder-shown {
+   font-style: italic;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.button {
+    background-color: #fdffec;
+    width: 55px;
+    height: 55px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 700;
+    border: 1px solid rgb(183, 182, 182);
+    border-radius: 8px;
+}
+.buttonOperator {
+    background-color: rgb(144, 255, 100);
+    width: 55px;
+    height: 55px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 700;
+    border: 1px solid rgb(147, 147, 147);
+    border-radius: 8px;
+
+}
+.buttonClear {
+    background-color: rgb(251, 131, 179);
+    width: 55px;
+    height: 55px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 700;
+    border: 1px solid rgb(147, 147, 147);
+    border-radius: 8px;
+}
+
+.buttonResult {
+    background-color: #fff243;
+    width: 55px;
+    height: 55px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 700;
+    border: 1px solid rgb(147, 147, 147);
+    border-radius: 8px;
+}
+
+.button:hover {
+    background-color: #fff243;
+}
+.button:active {
+    background-color: #ffee00;
+}
+
+.buttonOperator:hover {
+    background-color: rgb(108, 224, 63);
+}
+.buttonOperator:active {
+    background-color: rgb(70, 213, 14);
+}
+
+.buttonClear:hover {
+    background-color: rgb(246, 99, 158);
+}
+
+.buttonClear:active {
+    background-color:rgb(248, 36, 120) ;
+    
+}
+
+.buttonResult:hover {
+    background-color: #fda219;
+}
+.buttonResult:active {
+    background-color: #e98c00;
+}
